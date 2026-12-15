@@ -1230,6 +1230,6 @@ with tab_about:
 st.markdown(
     '<div class="ov-foot" style="display:flex;justify-content:space-between;'
     'border-top:1px solid #213252;padding-top:12px;margin-top:26px;">'
-    '<span>医学人工智能导论 · 课程结课项目 · OrthoVision v1.1</span>'
+    '<span>OrthoVision v1.1</span>'
     '<span>Xini</span></div>',
     unsafe_allow_html=True)
